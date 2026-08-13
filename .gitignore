@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+dist/
+*.iconset
+*.icns
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
